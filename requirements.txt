@@ -1,0 +1,20 @@
+# Django Backend (pour venv)
+Django==5.2.8
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+djangorestframework-simplejwt==5.3.1
+psycopg2-binary==2.9.9
+Pillow==10.4.0
+python-dotenv==1.0.0
+
+# Dépendances IA légères (nécessaires pour l'extraction de couleurs)
+# Note: YOLO (ultralytics, torch) reste dans yolo_env et est appelé via wrapper
+opencv-python==4.8.1.78
+numpy==1.24.3
+scikit-learn==1.3.0
+
+# YOLO & torch (doit être dans yolo_env, PAS dans venv)
+# ultralytics
+# torch
+# torchvision
+

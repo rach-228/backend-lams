@@ -1,0 +1,21 @@
+train: C:/Users/rachc/style_evaluation/datasets/fashionpedia/images/train
+val: C:/Users/rachc/style_evaluation/datasets/fashionpedia/images/val
+
+nc: 15   # nombre de classes
+
+names:
+  0: tshirt
+  1: shirt
+  2: polo
+  3: jeans
+  4: trousers
+  5: skirt
+  6: dress
+  7: sneaker
+  8: shoe
+  9: boot
+  10: blazer
+  11: tracksuit
+  12: short
+  13: bag
+  14: accessory

@@ -1,0 +1,38 @@
+path: C:/Users/rachc/style_evaluation/datasets/fashionpedia
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 29
+
+names:
+  0: shirt
+  1: top
+  2: sweater
+  3: cardigan
+  4: jacket
+  5: vest
+  6: pants
+  7: shorts
+  8: skirt
+  9: coat
+  10: dress
+  11: jumpsuit
+  12: cape
+  13: glasses
+  14: hat
+  15: headband
+  16: tie
+  17: glove
+  18: watch
+  19: belt
+  20: tights
+  21: sock
+  22: shoe
+  23: bag
+  24: scarf
+  25: hood
+  26: bow
+  27: flower
+  28: ruffle
